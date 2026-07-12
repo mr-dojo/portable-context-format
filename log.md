@@ -30,3 +30,13 @@ Event types: `learn`, `review`, `move`, `maintenance`, `schema`.
   no procedure; citation and uncertainty rules live in `agents.md`.
   Lifecycle moves stay a contract rule: explicit human instruction,
   repair links, log the move.
+
+## [2026-07-12] schema | Kit Defined
+
+- Source: bootstrap interview with the owner
+- Files changed: (none published — see note)
+- Notes: *Redacted from public history on 2026-08-16.* The original commit
+  and this entry described the owner's personal AI-harness-research
+  Charter in `state.md`. That content does not belong in a published
+  template, so `state.md` stays blank in this repository; the real
+  Charter lives in a private, non-public instance.
