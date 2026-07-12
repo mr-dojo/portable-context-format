@@ -30,3 +30,14 @@ Event types: `learn`, `review`, `move`, `maintenance`, `schema`.
   no procedure; citation and uncertainty rules live in `agents.md`.
   Lifecycle moves stay a contract rule: explicit human instruction,
   repair links, log the move.
+
+## [2026-07-12] schema | Kit Defined
+
+- Source: bootstrap interview with the owner
+- Files changed: `state.md`
+- Notes: Charter filled in. Kit tracks AI harness research for a single
+  owner, in service of building and maintaining agent harnesses. Sources:
+  wiki pages from the owner's other wiki, chats, similar material. Owner
+  tightened the contract default: all changes under `files/` (including
+  additions to `raw/`) need approval. Stop before any meaningful trust
+  boundary.

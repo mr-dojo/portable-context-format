@@ -11,29 +11,30 @@ grows into a diary, it is failing.
 
 ## Charter
 
-Fill this in with `skills/bootstrap.md`.
-
-- **Purpose:** (what this kit is for)
-- **Primary user:** (who this kit serves)
-- **Decision or workflow this improves:** (what gets better because this
-  kit exists)
-- **Source types:** (what kinds of material belong in `files/raw/`)
-- **Excluded source types:** (what should never go in this kit)
-- **Cadence:** (how often this kit gets new material or review; manual
-  until stated otherwise)
-- **Review boundaries:** (what needs explicit human approval before the
-  agent acts)
-- **Stop conditions:** (when the agent should stop and ask instead of
-  continuing)
+- **Purpose:** Tracking the latest research in AI harnesses.
+- **Primary user:** Just the owner. Personal kit, no team.
+- **Decision or workflow this improves:** Building and maintaining agent
+  harnesses.
+- **Source types:** Wiki pages from another wiki the owner holds; other
+  chats and material like that.
+- **Excluded source types:** Never credentials, medical records, PII, or
+  payment data — anything of that kind.
+- **Cadence:** Manual until stated otherwise.
+- **Review boundaries:** Approval required before changing anything in the
+  `files/` folder — including additions to `files/raw/`. This is stricter
+  than the contract default of "append to raw/ freely" and supersedes it.
+- **Stop conditions:** Stop before any meaningful trust boundary, plus the
+  contract defaults (file moves without instruction, unclear or
+  self-contradicting sources, drift outside this Charter).
 
 ## Current Focus
 
-(one or two lines on what matters right now; empty until there is something
-real to say)
+Kit just defined. No source material in yet.
 
 ## Next Useful Move
 
-(the single next concrete step; empty until there is one)
+Bring in the first batch of wiki pages via `skills/learn.md` (with approval
+for the `files/raw/` writes).
 
 ## Pending Review
 
