@@ -13,7 +13,7 @@ At the start of every session, before answering or acting: `agents.md`
 - `files/` is human-owned. The human decides what goes in and when it moves
   between `raw/`, `draft/`, `published/`, `foundation/`, and `archive/`.
   Append to `raw/` freely. Move a file only on explicit instruction, then
-  repair links and log it (`skills/promote.md`).
+  repair inbound links and log the move.
 - `wiki/` is agent-owned. Create, update, reorganize freely. Keep it
   regenerable from `files/` plus `log.md`; question pages regenerate as
   their questions recur.

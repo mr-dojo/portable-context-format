@@ -18,7 +18,7 @@ came from. A claim without a citation is a guess, and guesses get labeled
 ## Sources
 
 Compiled notes on individual sources from `files/`. Empty until the first
-source is ingested.
+source is learned.
 
 ## Concepts
 

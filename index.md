@@ -27,12 +27,10 @@ contract.
 | When the human says something like | Run |
 |---|---|
 | "set this kit up" (or the Charter in `state.md` is empty) | `skills/bootstrap.md` |
-| "save this" with a note, transcript, or file | `skills/capture.md` |
-| "process this raw file" (or a raw file is not yet compiled) | `skills/ingest.md` |
-| "what do we know about X", or any question | `skills/answer.md` |
+| "learn this" or "save this" (a note, transcript, file, anything worth keeping, or a raw file not yet compiled) | `skills/learn.md` |
 | "check this kit's health" | `skills/review.md` |
-| "move this file to published" (any lifecycle move) | `skills/promote.md` |
 
-When a file moves between lifecycle folders under `files/`, links that
-pointed at the old location get repaired as part of the move. See
-`skills/promote.md`.
+Questions need no skill: the agent answers from the folder with citations
+and uncertainty labels (see `agents.md`). Lifecycle moves under `files/`
+happen only on the human's explicit instruction; the agent repairs links
+that pointed at the old location and logs the move.

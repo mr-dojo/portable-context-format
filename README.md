@@ -27,14 +27,12 @@ No app. No database. No login. Folders and markdown.
 3. Ask the agent to run `skills/bootstrap.md`. It interviews you briefly and
    fills in `state.md`.
 4. Hand the agent something real (a note, a transcript, a document) and say
-   "save this." It runs `skills/capture.md`, which files it into
-   `files/raw/` verbatim.
-5. Ask the agent to run `skills/ingest.md`, which compiles the new raw file
-   into `wiki/`.
-6. Ask a question about it. The agent runs `skills/answer.md` and answers
-   from the folder, with citations.
+   "learn this." It runs `skills/learn.md`: the material gets filed into
+   `files/raw/` verbatim, and what it teaches gets compiled into `wiki/`.
+5. Ask a question about it. The agent answers from the folder, with
+   citations.
 
-That is the whole loop: capture, compile, use.
+That is the whole loop: it learns, you ask, it answers from what it knows.
 
 ## The Layer Map
 
@@ -72,7 +70,7 @@ needs to say "draft" or "published."
 
 Files move between these folders only when a human decides to move them. The
 agent executes the move, repairs any links that pointed at the old location,
-and logs it. See `skills/promote.md`.
+and logs it.
 
 ## The Portability Promise
 
