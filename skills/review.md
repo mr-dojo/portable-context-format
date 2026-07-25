@@ -17,7 +17,7 @@ The human asks for a review, or a scheduled review runs (see
 
 ## Steps
 
-1. Read `agents.md`, `state.md`, `wiki/index.md`, and the pages under
+1. Read `AGENTS.md`, `state.md`, `wiki/index.md`, and the pages under
    review.
 2. For each page, check: does every substantive claim cite a source? Is the
    citation still accurate? Is anything unlabeled that should carry an

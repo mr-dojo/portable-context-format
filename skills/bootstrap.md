@@ -17,7 +17,7 @@ re-define what the kit is for.
 
 ## Steps
 
-1. Read `agents.md`, `state.md`, and `index.md`.
+1. Read `AGENTS.md`, `state.md`, and `index.md`.
 2. Ask the human, briefly, for each empty field in the Charter
    block: purpose, primary user, decision or workflow this improves, source
    types, excluded source types, cadence, review boundaries, stop

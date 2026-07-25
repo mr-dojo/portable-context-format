@@ -13,7 +13,7 @@ where it started. Question pages regenerate as their questions recur.
 
 Every substantive claim in these pages should cite the file in `files/` it
 came from. A claim without a citation is a guess, and guesses get labeled
-`hypothesis` (see `agents.md`).
+`hypothesis` (see `AGENTS.md`).
 
 ## Sources
 
