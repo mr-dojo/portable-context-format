@@ -1,12 +1,12 @@
 # Index
 
-Routing map for this folder. Read [agents.md](agents.md) for the operating
+Routing map for this folder. Read [AGENTS.md](AGENTS.md) for the operating
 contract.
 
 | Surface | Read when |
 |---|---|
 | `README.md` | orienting a human to this kit for the first time |
-| `agents.md` | orienting an agent at the start of any session |
+| `AGENTS.md` | orienting an agent at the start of any session |
 | `state.md` | checking the Charter, current focus, or pending review |
 | `log.md` | checking what has happened, or recovering context after a gap |
 | `LICENSE` | checking what you may do with this kit (CC0) |
@@ -31,6 +31,6 @@ contract.
 | "check this kit's health" | `skills/review.md` |
 
 Questions need no skill: the agent answers from the folder with citations
-and uncertainty labels (see `agents.md`). Lifecycle moves under `files/`
+and uncertainty labels (see `AGENTS.md`). Lifecycle moves under `files/`
 happen only on the human's explicit instruction; the agent repairs links
 that pointed at the old location and logs the move.

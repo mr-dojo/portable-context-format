@@ -4,7 +4,7 @@ This folder is a context kit. Read it, act inside its boundaries, leave a trail.
 
 ## Read Order
 
-At the start of every session, before answering or acting: `agents.md`
+At the start of every session, before answering or acting: `AGENTS.md`
 (this file), then `state.md`, `files/foundation/`, `index.md`,
 `wiki/index.md`, and the last few entries of `log.md`.
 

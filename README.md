@@ -15,7 +15,7 @@ Three parties, three jobs:
   moves between lifecycle stages.
 - **The agent** owns the synthesis. It reads `files/` and compiles working
   understanding into `wiki/`.
-- **The contract** ([agents.md](agents.md)) owns the boundary. It says what
+- **The contract** ([AGENTS.md](AGENTS.md)) owns the boundary. It says what
   the agent may do on its own and what needs your say-so.
 
 No app. No database. No login. Folders and markdown.
@@ -39,7 +39,7 @@ That is the whole loop: it learns, you ask, it answers from what it knows.
 | Surface | Owner | Purpose |
 |---|---|---|
 | `README.md` | human-facing | orientation for people |
-| `agents.md` | contract | orientation and rules for agents |
+| `AGENTS.md` | contract | orientation and rules for agents |
 | `index.md` | routing | map of the whole folder |
 | `state.md` | both | current focus, definition, pending review |
 | `log.md` | agent | append-only record of what happened |

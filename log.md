@@ -40,3 +40,13 @@ Event types: `learn`, `review`, `move`, `maintenance`, `schema`.
   Charter in `state.md`. That content does not belong in a published
   template, so `state.md` stays blank in this repository; the real
   Charter lives in a private, non-public instance.
+
+## [2026-07-25] schema | Canonicalize AGENTS.md
+
+- Source: owner request
+- Files changed: `agents.md` replaced by `AGENTS.md`; `README.md`,
+  `index.md`, `skills/bootstrap.md`, `skills/review.md`, `wiki/index.md`,
+  `log.md` updated
+- Notes: replaced lowercase `agents.md` with uppercase `AGENTS.md` as the
+  canonical agent contract for better compatibility with tools that
+  auto-discover that filename.
